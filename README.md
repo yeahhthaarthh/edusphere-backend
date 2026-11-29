@@ -94,5 +94,3 @@ Frontend: https://714cbf9b-edusphere-frontend.shankaryatharth240.workers.dev/
 Built as a CBSE Class XII Informatics Practices project — student-built, non-commercial, for academic use only.
 
 ---
-
-*Paste this into your repo's root as `README.md`.*
